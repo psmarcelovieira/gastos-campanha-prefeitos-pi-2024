@@ -18,12 +18,13 @@ A análise não julga ninguém. Ela aponta **onde olhar primeiro**, pensando em 
 
 ## Base de dados
 
-| Arquivo                                       | Fonte                                                                                                                                     |
-| --------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| `despesas_pagas_candidatos_2024_PI.csv`       | [Dados Abertos do TSE — Prestação de Contas Eleitorais 2024](https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2024) |
-| `despesas_contratadas_candidatos_2024_PI.csv` | idem                                                                                                                                      |
-| `receitas_candidatos_2024_PI.csv`             | idem                                                                                                                                      |
-| `Tabela_Limites_Gastos_Piaui_2016_2024.xlsx`  | Anexo da Portaria TSE nº 593/2024 (limites de gastos)                                                                                     |
+| Arquivo                                             | Fonte                                                                                                                                     |
+| --------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | --- |
+| `despesas_pagas_candidatos_2024_PI.csv`             | [Dados Abertos do TSE — Prestação de Contas Eleitorais 2024](https://dadosabertos.tse.jus.br/dataset/prestacao-de-contas-eleitorais-2024) |
+| `despesas_contratadas_candidatos_2024_PI.csv`       | idem                                                                                                                                      |
+| `receitas_candidatos_2024_PI.csv`                   | idem                                                                                                                                      |
+| `receitas_candidatos_doador_originario_2024_PI.csv` | idem (avaliado e não usado: ver seção 1 do notebook)                                                                                      |     |
+| `Tabela_Limites_Gastos_Piaui_2016_2024.xlsx`        | Anexo da Portaria TSE nº 593/2024 (limites de gastos)                                                                                     |
 
 Recorte: candidatos a prefeito dos 224 municípios do Piauí, Eleições Municipais de 2024. Os dicionários oficiais das colunas estão em `dados/dicionario/`.
 
